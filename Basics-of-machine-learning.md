@@ -1,12 +1,12 @@
 ## Basics of machine learning
-### Machine learning 
+### Machine learning 📝
 
 * Read introduction to ML, rest of this section is interactive trials
   * https://www.manning.com/books/machine-learning-bookcamp - read Free 1st chapter 
   * \[Alternate\]  Watch video https://www.youtube.com/watch?v=pHiMN_gy9mk - Machine learning roadmap (Part I )
     * This video is walk through of a 'map' that is comprehensive for learning ML in detail
 
-### Interactive exercise
+### Interactive exercise 🛠️
 
 * Use the web based IDE platform to try out ML functions with least bit of coding 
   * Create free Wolfram cloud account https://www.wolfram.com/cloud/
