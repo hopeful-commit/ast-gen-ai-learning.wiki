@@ -5,7 +5,7 @@
 * More detailed introduction 
   * https://www.3blue1brown.com/topics/neural-networks
   * https://www.youtube.com/watch?v=aircAruvnKk
-  * Optional: Read chapter1 of this excellent book(the detailed video actually covers good amount of this at high level)
+  * Optional: Read **Chapter 1** of this excellent book (the detailed video actually covers good amount of this at high level)
    * http://neuralnetworksanddeeplearning.com/chap1.html
    * Intro for the book by the author - https://www.youtube.com/watch?v=EoSKayBzi70 
 
