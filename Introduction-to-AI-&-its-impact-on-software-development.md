@@ -18,8 +18,7 @@
  
 ### How should we talk with AIs (Optional)
 * This was written in 2015, well before much of the advances in NLP and introduction of GPT. However, thinking about 'how to talk to AI' is still fundamental, especially as we get to Prompt engineering later on. 
-  * [https://writings.stephenwolfram.com/2015/11/how-should-we-talk-to-ais/](https://urldefense.com/v3/__https:/writings.stephenwolfram.com/2015/11/how-should-we-talk-to-ais/__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIX_Jx0LF$) - Understanding AIs sec
-tion 
+  * [https://writings.stephenwolfram.com/2015/11/how-should-we-talk-to-ais/](https://urldefense.com/v3/__https:/writings.stephenwolfram.com/2015/11/how-should-we-talk-to-ais/__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIX_Jx0LF$) - Understanding AIs section 
 
 ### Exercise - Its very important to take time and apply the understanding above 
 * Identify the types of AI you use on a regular basis
