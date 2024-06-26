@@ -5,3 +5,6 @@
 ## [Basics of machine learning](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Basics-of-machine-learning)
 
 ## [Deep learning essentials](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Deep-learning-essentials)
+
+**Feedback from ChatGpt on our Wiki**
+[https://chatgpt.com/share/d687fcae-8ece-4daa-88b1-2641c0690ae9](https://chatgpt.com/share/d687fcae-8ece-4daa-88b1-2641c0690ae9)
