@@ -29,7 +29,7 @@ For some of the material you can choose to either watch the video or read the ma
 
 ## Month 2: Diving deeper into Generative AI
 
-### Introduction to Generative AI
+### [Introduction to Generative AI](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Introduction to Generative AI)
 
 ### Natural Language Processing (NLP) with AI
 
