@@ -33,7 +33,7 @@ For some of the material you can choose to either watch the video or read the ma
 
 ### [Natural Language Processing (NLP) with AI](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Natural-Language-Processing-(NLP)-with-AI)
 
-### Risk, Ethics and Bias in AI
+### [Risk, Ethics and Bias in AI](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Risk,-Ethics-and-Bias-in-AI)
 
 ### Intermediate Project Checkpoint
 
