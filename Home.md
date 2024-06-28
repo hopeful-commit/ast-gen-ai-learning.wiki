@@ -41,7 +41,7 @@ For some of the material you can choose to either watch the video or read the ma
 
 ### [Advanced Generative Techniques](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Advanced-Generative-Techniques)
 
-### Integrating AI with Software Development
+### [Integrating AI with Software Development](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Integrating-AI-with-Software-Development)
 
 ### Capstone Project Work
 
