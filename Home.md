@@ -2,7 +2,8 @@
 
 ### How to use this learning guide
 
-Please note the following icons in use throughout this guide.  For some of the material you can choose to either watch the video or read the material based on your preference and style of learning
+Please note the following icons in use throughout this guide.  
+For some of the material you can choose to either watch the video or read the material based on your preference and style of learning
 
 >🎯 Weekly learning objective
 >
