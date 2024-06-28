@@ -16,7 +16,7 @@
 * Follow exercises here
   * https://writings.stephenwolfram.com/2017/05/machine-learning-for-middle-schoolers/ 
 
-### Other exercises
+### Other exercises 🛠️ 
 * Classification: https://www.wolfram.com/language/introduction-machine-learning/classification/
   * Try out a few examples, at least till Titanic survival plot by Class, Age etc.
 
