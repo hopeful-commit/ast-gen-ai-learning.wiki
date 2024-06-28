@@ -31,3 +31,6 @@
 * Identify the types of AI you use on a regular basis
 * Predict which of the Software 2.0 or 3.0 will become a reality for yourself in 3-5 years
 * Predict which branch of the AI (besides Gen AI) will be the next one to see major breakthrough and exponential growth 
+
+##### Further reading/learning
+Artificial Intelligence (audiobook): https://libbyapp.com/library/schwabinfocenter/generated-245944/page-1/4733286 
