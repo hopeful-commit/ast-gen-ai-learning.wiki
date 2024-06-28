@@ -16,6 +16,8 @@ For some of the material you can choose to either watch the video or read the ma
 >🛠️ Exercise
 >
 >🔀 Choose video OR article (you are welcome to do both)
+>
+>🔒 Requires Schwab network access to view
 
 ## Month 1: Introduction to AI and Machine Learning Fundamentals
 
