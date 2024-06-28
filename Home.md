@@ -39,7 +39,7 @@ For some of the material you can choose to either watch the video or read the ma
 
 ## Month 3: Applied Generative AI and Capstone Project
 
-### Advanced Generative Techniques
+### [Advanced Generative Techniques](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Advanced-Generative-Techniques)
 
 ### Integrating AI with Software Development
 
