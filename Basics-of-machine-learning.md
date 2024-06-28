@@ -1,9 +1,10 @@
-## Basics of machine learning
-### Machine learning 📝
+## Week 2: Basics of machine learning
+🎯 _Objective TBD_
+### Machine learning 
 
-* Read introduction to ML, rest of this section is interactive trials
-  * https://www.manning.com/books/machine-learning-bookcamp - read Free 1st chapter 
-  * \[Alternate\]  Watch video https://www.youtube.com/watch?v=pHiMN_gy9mk - Machine learning roadmap (Part I )
+* 🔀 Read introduction to ML, rest of this section is interactive trials
+  * 📖  https://www.manning.com/books/machine-learning-bookcamp - read Free 1st chapter 
+  * 🎥 Watch video https://www.youtube.com/watch?v=pHiMN_gy9mk - Machine learning roadmap (Part I )
     * This video is walk through of a 'map' that is comprehensive for learning ML in detail
 
 ### Interactive exercise 🛠️
