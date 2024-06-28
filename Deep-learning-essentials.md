@@ -1,4 +1,6 @@
-# Deep learning essentials
+# Week 3: Deep learning essentials
+🎯 _Objective TBD_
+
 ## Understanding deep learning & neural networks
 * Machine learning vs deep learning - Watch introduction video 
   * https://www.youtube.com/watch?v=q6kJ71tEYqM - Machine learning vs deep learning 
