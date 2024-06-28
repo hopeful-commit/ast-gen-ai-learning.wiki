@@ -2,7 +2,7 @@
 ### Week 1: Overview of Artificial Intelligence
 🎯 _Objective TBD_
 
-#### 🔒 Artificial Intelligence at Schwab(CTO Forum 6/22/23) - Requires company intranet connection
+#### 🔒 Artificial Intelligence at Schwab(CTO Forum 6/22/23)
 * 🎥 [https://www.schw.co/ctof-ai-at-schwab](https://www.schw.co/ctof-ai-at-schwab)
 * 📖 ADD Handout
 
