@@ -35,7 +35,7 @@ For some of the material you can choose to either watch the video or read the ma
 
 ### [Risk, Ethics and Bias in AI](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Risk,-Ethics-and-Bias-in-AI)
 
-### Intermediate Project Checkpoint
+### [Intermediate Project Checkpoint](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Intermediate-Project-Checkpoint)
 
 ## Month 3: Applied Generative AI and Capstone Project
 
