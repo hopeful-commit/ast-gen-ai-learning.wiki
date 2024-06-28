@@ -1,9 +1,20 @@
 # Overview of AI
 
 ### How to use this learning guide
-🎯 Weekly learning objective
-❗ Take note/important
-🛠️ Interactive exercise
+
+Please note the following icons in use throughout this guide
+
+>🎯 Weekly learning objective
+>
+>❗ Take note/important
+>
+>📖 Reading material
+>
+>🎥 Video 
+>
+>🛠️ Interactive exercise
+>
+>🔀 Choose video OR article (you are welcome to do both)
 
 ## [Introduction to AI & its impact on software development](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Introduction-to-AI-&-its-impact-on-software-development)
 
