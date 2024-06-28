@@ -17,11 +17,30 @@ For some of the material you can choose to either watch the video or read the ma
 >
 >🔀 Choose video OR article (you are welcome to do both)
 
-## [Introduction to AI & its impact on software development](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Introduction-to-AI-&-its-impact-on-software-development)
+## Month 1: Introduction to AI and Machine Learning Fundamentals
 
-## [Basics of machine learning](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Basics-of-machine-learning)
+### [Introduction to AI & its impact on software development](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Introduction-to-AI-&-its-impact-on-software-development)
 
-## [Deep learning essentials](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Deep-learning-essentials)
+### [Basics of machine learning](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Basics-of-machine-learning)
 
-**Feedback from ChatGpt on our Wiki**
-[https://chatgpt.com/share/d687fcae-8ece-4daa-88b1-2641c0690ae9](https://chatgpt.com/share/d687fcae-8ece-4daa-88b1-2641c0690ae9)
+### [Deep learning essentials](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Deep-learning-essentials)
+
+## Month 2: Diving deeper into Generative AI
+
+### Introduction to Generative AI
+
+### Natural Language Processing (NLP) with AI
+
+### Risk, Ethics and Bias in AI
+
+### Intermediate Project Checkpoint
+
+## Month 3: Applied Generative AI and Capstone Project
+
+### Advanced Generative Techniques
+
+### Integrating AI with Software Development
+
+### Capstone Project Work
+
+### Capstone Presentations & Course Wrap-up
