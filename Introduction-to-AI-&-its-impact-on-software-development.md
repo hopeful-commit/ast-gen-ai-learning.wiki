@@ -2,6 +2,9 @@
 ### Week 1: Overview of Artificial Intelligence
 🎯 _Objective TBD_
 
+#### Artificial Intelligence at Schwab(CTO Forum 6/22/23) - Requires company intranet connection
+* 🎥 [https://www.schw.co/ctof-ai-at-schwab](https://www.schw.co/ctof-ai-at-schwab)
+
 #### Artificial Intelligence: A Guide for Thinking Humans
 * 🎥 Watch 1hr of the video. Main presentation starts at 3:50. You can skip Q&A. This is a summary of the book on this topic by the author.
   * [https://www.youtube.com/watch?v=NMUqvhuDZtQ](https://urldefense.com/v3/__https:/www.youtube.com/watch?v=NMUqvhuDZtQ__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIWQROnv2$)
