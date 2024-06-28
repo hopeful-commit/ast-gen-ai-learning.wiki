@@ -3,7 +3,8 @@
 🎯 _Objective TBD_
 
 #### Artificial Intelligence at Schwab(CTO Forum 6/22/23) - Requires company intranet connection
-* 🎥 [https://www.schw.co/ctof-ai-at-schwab](https://www.schw.co/ctof-ai-at-schwab)
+* 🔒🎥 [https://www.schw.co/ctof-ai-at-schwab](https://www.schw.co/ctof-ai-at-schwab)
+* 🔒📖 ADD Handout
 
 #### Artificial Intelligence: A Guide for Thinking Humans
 * 🎥 Watch 1hr of the video. Main presentation starts at 3:50. You can skip Q&A. This is a summary of the book on this topic by the author.
