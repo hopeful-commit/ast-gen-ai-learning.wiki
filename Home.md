@@ -13,7 +13,7 @@ For some of the material you can choose to either watch the video or read the ma
 >
 >🎥 Video 
 >
->🛠️ Interactive exercise
+>🛠️ Exercise
 >
 >🔀 Choose video OR article (you are welcome to do both)
 
