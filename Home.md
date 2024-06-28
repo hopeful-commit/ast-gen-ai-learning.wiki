@@ -43,6 +43,6 @@ For some of the material you can choose to either watch the video or read the ma
 
 ### [Integrating AI with Software Development](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Integrating-AI-with-Software-Development)
 
-### Capstone Project Work
+### [Capstone Project Work](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Capstone-Project-Work)
 
-### Capstone Presentations & Course Wrap-up
+### [Capstone Presentations & Course Wrap-up]
