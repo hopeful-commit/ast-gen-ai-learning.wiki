@@ -45,4 +45,4 @@ For some of the material you can choose to either watch the video or read the ma
 
 ### [Capstone Project Work](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Capstone-Project-Work)
 
-### [Capstone Presentations & Course Wrap-up]
+### [Capstone Presentations & Course Wrap-up](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Capstone-Presentations-&-Course-Wrap%E2%80%90up)
