@@ -31,7 +31,7 @@ For some of the material you can choose to either watch the video or read the ma
 
 ### [Introduction to Generative AI](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Introduction-to-Generative-AI)
 
-### [Natural Language Processing (NLP) with AI]
+### [Natural Language Processing (NLP) with AI](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Natural-Language-Processing-(NLP)-with-AI)
 
 ### Risk, Ethics and Bias in AI
 
