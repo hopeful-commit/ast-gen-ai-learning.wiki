@@ -19,7 +19,7 @@ This 3 month learning path on Generative AI will provide a gentle introduction o
 * Prompt engineering for more optimal results
 
 
-### How to use this learning guide
+## How to use this learning guide
 
 Please note the following icons in use throughout this guide.  
 For some of the material you can choose to either watch the video or read the material based on your preference and style of learning
