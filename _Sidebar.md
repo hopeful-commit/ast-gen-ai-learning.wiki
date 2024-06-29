@@ -10,11 +10,7 @@
 ### [Week 4: Intermediate Project Checkpoint](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Intermediate-Project-Checkpoint)
 
 ## Month 3: Applied Generative AI and Capstone Project
-
-### [Advanced Generative Techniques](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Advanced-Generative-Techniques)
-
-### [Integrating AI with Software Development](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Integrating-AI-with-Software-Development)
-
-### [Capstone Project Work](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Capstone-Project-Work)
-
-### [Capstone Presentations & Course Wrap-up](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Capstone-Presentations-&-Course-Wrap%E2%80%90up)
+### [Week 1: Advanced Generative Techniques](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Advanced-Generative-Techniques)
+### [Week 2: Integrating AI with Software Development](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Integrating-AI-with-Software-Development)
+### [Week 3: Capstone Project Work](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Capstone-Project-Work)
+### [Week 4: Capstone Presentations & Course Wrap-up](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Capstone-Presentations-&-Course-Wrap%E2%80%90up)
