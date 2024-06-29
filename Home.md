@@ -1,4 +1,23 @@
-# Overview of AI
+# AST Gen AI Learning Path
+This 3 month learning path on Generative AI will provide a gentle introduction on this topic and curated resources for further learning. It is geared towards software engineers but assumes no other prior knowledge about AI
+
+## What you have already
+#### Foundational Skills (such as)
+* Continuous learning
+* Analytical Thinking
+* Problem solving & collaboration
+#### Detailed Engineering Skills (such as)
+* Secure coding fundamentals
+* Software engineering patterns and practices
+* Some programming experience
+
+## What you will learn by completing this course
+* Natural Language Processing(NLP) fundamentals
+* Conceptual knowledge of Large Language Models (LLMs)
+* How to use and build AI responsibly
+* How to safely use AI assistants for coding and research
+* Prompt engineering for more optimal results
+
 
 ### How to use this learning guide
 
