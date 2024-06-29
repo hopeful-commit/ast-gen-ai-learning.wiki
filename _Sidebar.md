@@ -1,3 +1,4 @@
+# Course Curriculum
 ## Month 1: Introduction to AI and Machine Learning Fundamentals
 ### [Week 1: Introduction to AI & its impact on software development](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Introduction-to-AI-&-its-impact-on-software-development)
 ### [Week 2: Basics of machine learning](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Basics-of-machine-learning)
