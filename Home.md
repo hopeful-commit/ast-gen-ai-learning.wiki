@@ -21,6 +21,21 @@ This 3 month learning path on Generative AI will provide a gentle introduction o
 
 ## How to use this learning guide
 
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
+> [!TIP]
+> Optional information to help a user be more successful.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
+> [!CAUTION]
+> Negative potential consequences of an action.
+
 Please note the following icons in use throughout this guide.  
 For some of the material you can choose to either watch the video or read the material based on your preference and style of learning
 
