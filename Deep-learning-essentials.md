@@ -1,5 +1,6 @@
 ## Week 3: Deep learning essentials
-🎯 _Objective TBD_
+🎯 _Understand how deep learning differs from machine learning_  
+🎯 _Get first hand experience in building a simple deep learning model_  
 
 ### Understanding deep learning & neural networks
 * 🎥 Machine learning vs deep learning - Watch introduction video 
@@ -9,11 +10,13 @@
   * 🎥 https://www.youtube.com/watch?v=aircAruvnKk
   * Optional: Read **Chapter 1** of this excellent book (the detailed video actually covers good amount of this at high level)
    * 📖 http://neuralnetworksanddeeplearning.com/chap1.html
+   * 🎯 _Just get through the chapter, don't worry about the parts that don't make sense in first go, its not important for this exercise_
    * 🎥 Intro for the book by the author - https://www.youtube.com/watch?v=EoSKayBzi70 
 
 ### Key frameworks: Tensorflow, PyTorch
 * 🛠️ Follow this interactive exercise:
   * https://course.fast.ai/#why-deep-learning - Lesson 1
+    * Link to notebook : https://www.kaggle.com/code/jhoward/is-it-a-bird-creating-a-model-from-your-own-data
 
 ### Additional resources
 * https://www.youtube.com/playlist?list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0 - Playlist of short intros to concepts
