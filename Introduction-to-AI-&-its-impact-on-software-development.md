@@ -44,4 +44,4 @@
 * Predict which branch of the AI (besides Gen AI) will be the next one to see major breakthrough and exponential growth 
 
 ##### Further reading/learning
-Artificial Intelligence (audiobook): https://libbyapp.com/library/schwabinfocenter/generated-245944/page-1/4733286 
+📖 Artificial Intelligence (audiobook): https://libbyapp.com/library/schwabinfocenter/generated-245944/page-1/4733286 
