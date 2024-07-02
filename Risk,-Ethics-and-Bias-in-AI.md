@@ -1,2 +1,14 @@
 ## Week 1: Risk, Ethics and Bias in AI
-🎯 _Objective TBD_
+🎯 _At this point you should already have a good understanding of influences of data in AI, here we look at broader implications with use of AI_
+
+### Key concerns and opportunities 
+
+* [A Right to Warn about Advanced Artificial Intelligence](https://righttowarn.ai/)
+* [AI For Good Lab - Microsoft Research: Ai-for-good-book](https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/ai-for-good-book/) (Chapter 2)
+
+### Exercise
+
+* What are you concerns? What do you see emerging as a risk in 1, 2 and 3 year time frames
+  * Type of risk?
+  * Who it may affect?
+  * What could be done?
