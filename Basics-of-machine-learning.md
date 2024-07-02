@@ -13,11 +13,13 @@
 🎯 _Go beyond theory, try changing data and see how it changes results_   
 🎯 _Get familiar with Python (preferred) or Wolfram IDE to try out other techniques and go beyond the basics_   
 
-* 🔀 Use source code from book above (https://www.manning.com/downloads/2099) 
+* 🔀 Choose python or Wolfram cloud to try out some exercises
+
+1. Use source code from book above (https://www.manning.com/downloads/2099). For using Jupyter, use this guide:  https://www.kaggle.com/code/jhoward/jupyter-notebook-101
 
 or
 
-* use low-code option below with Wolfram cloud
+2. use low-code option below with Wolfram cloud
   * Create free Wolfram cloud account https://www.wolfram.com/cloud/, Watch short 5 min video about how to use the IDE.
   * Follow exercises here https://writings.stephenwolfram.com/2017/05/machine-learning-for-middle-schoolers/  
 
