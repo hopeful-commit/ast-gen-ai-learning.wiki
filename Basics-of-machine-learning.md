@@ -1,13 +1,20 @@
 ## Week 2: Basics of machine learning
-🎯 _Objective TBD_
+🎯 _First hand experience of ML concepts_   
+
 ### Machine learning 
+🎯 _Understand how machine learning differs from procedural software development, and the important role of data_   
 
 * 🔀 Read introduction to ML, rest of this section is interactive trials
-  * 📖  https://www.manning.com/books/machine-learning-bookcamp - read Free 1st chapter 
+  * 📖  https://www.manning.com/books/machine-learning-bookcamp - read Free 1st chapter - This is preferred option.
   * 🎥 Watch video https://www.youtube.com/watch?v=pHiMN_gy9mk - Machine learning roadmap (Part I )
     * This video is walk through of a 'map' that is comprehensive for learning ML in detail
 
 ### Interactive exercise 🛠️
+🎯 _Go beyond theory, try changing data and see how it changes results_   
+🎯 _Get familiar with Python (preferred) or Wolfram IDE to try out other techniques and go beyond the basics_   
+
+* 🔀 Use source code from book above (https://www.manning.com/downloads/2099) or
+ * use low-code option below with Wolfram cloud
 
 * Use the web based IDE platform to try out ML functions with least bit of coding 
   * Create free Wolfram cloud account https://www.wolfram.com/cloud/
