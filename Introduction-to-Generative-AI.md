@@ -1,14 +1,24 @@
 ## Week 1 Introduction to Generative AI
 🎯 _Understand the foundational concepts behind how ChatGPT responds to questions_
 
-### 
+###  Foundational concepts
+
+* 🎥 LLM: What is it? - https://www.youtube.com/watch?v=5sLYAQS9sWQ&list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0&index=2
+* 🎥 Transformers : https://www.youtube.com/watch?v=ZXiruGOCn9s&list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0&index=7
+* 🎥 Prompt tuning: https://www.youtube.com/watch?v=TpMIssRdhco
+
 * 📖 Read as much of the post as you can. Its also available in book form. https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/ 
    * This long article also recaps some of the foundational AI & ML concepts with respect to its application in Generative AI.
 
-### 🔒 Gen AI At Schwab(CTO Forum 7/18/23)
-* 🎥 https://schw.co/ctof-genai-at-schwab
-* 📖 ADD handout
+### Prompt engineering
+🎯 _Try out the examples as you watch the video_
+
+* [DLAI - ChatGPT Prompt Engineering for Developers (deeplearning.ai)](https://learn.deeplearning.ai/courses/chatgpt-prompt-eng/lesson/1/introduction)
 
 ### Generative AI Models
 
 ### Resources
+### 🔒 Gen AI At Schwab(CTO Forum 7/18/23)
+* 🎥 https://schw.co/ctof-genai-at-schwab
+* More examples and walk throughs of prompt engineering: [Prompt Engineering Guide – DAIR.AI](https://dair.ai/projects/prompt-engineering/)
+  * https://www.promptingguide.ai 
