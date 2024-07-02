@@ -19,5 +19,5 @@
     * Link to notebook : https://www.kaggle.com/code/jhoward/is-it-a-bird-creating-a-model-from-your-own-data
 
 ### Additional resources
-* https://www.youtube.com/playlist?list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0 - Playlist of short intros to concepts
-* https://libbyapp.com/library/schwabinfocenter/generated-245944/page-1/5318362 - Deep Learning (ebook):  
+* 🎥 https://www.youtube.com/playlist?list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0 - Playlist of short intros to concepts
+* 📖 https://libbyapp.com/library/schwabinfocenter/generated-245944/page-1/5318362 - Deep Learning (ebook):  
