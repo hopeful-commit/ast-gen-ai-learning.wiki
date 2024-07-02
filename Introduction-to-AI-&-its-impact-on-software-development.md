@@ -1,6 +1,10 @@
 ## Introduction to AI & its impact on software development
 ### Week 1: Overview of Artificial Intelligence
-🎯 _Objective TBD_
+🎯 _Get familiar with the branches of AI and where the new innovations fall_
+🎯 _Be able to recognize the differences in types of AI technologies_
+🎯 _Form  an informed opinion on future trend of AI's evolution and its role in application development_
+
+
 
 #### 🔒 Artificial Intelligence at Schwab(CTO Forum 6/22/23)
 * 🎥 [https://www.schw.co/ctof-ai-at-schwab](https://www.schw.co/ctof-ai-at-schwab)
