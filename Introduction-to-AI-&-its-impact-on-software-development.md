@@ -5,11 +5,6 @@
 🎯 _Form  an informed opinion on future trend of AI's evolution and its role in application development_  
 
 
-
-#### 🔒 Artificial Intelligence at Schwab(CTO Forum 6/22/23)
-* 🎥 [https://www.schw.co/ctof-ai-at-schwab](https://www.schw.co/ctof-ai-at-schwab)
-* 📖 ADD Handout
-
 #### Artificial Intelligence: A Guide for Thinking Humans
 * 🎥 Watch 1hr of the video. Main presentation starts at 3:50. You can skip Q&A. This is a summary of the book on this topic by the author.
 
@@ -45,3 +40,6 @@
 
 ##### Further reading/learning
 📖 Artificial Intelligence (audiobook): https://libbyapp.com/library/schwabinfocenter/generated-245944/page-1/4733286 
+
+#### 🔒 Artificial Intelligence at Schwab(CTO Forum 6/22/23)
+* 🎥 [https://www.schw.co/ctof-ai-at-schwab](https://www.schw.co/ctof-ai-at-schwab)
