@@ -1,4 +1,4 @@
-## Week 2: Risk, Ethics and Bias in AI
+## Week 3: Risk, Ethics and Bias in AI
 🎯 _At this point you should already have a good understanding of influences of data in AI, here we look at broader implications with use of AI_
 
 ### Key concerns and opportunities 
