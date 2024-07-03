@@ -3,6 +3,8 @@
 ### [Week 1: Introduction to AI & its impact on software development](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Introduction-to-AI-&-its-impact-on-software-development)
 ### [Week 2: Basics of machine learning](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Basics-of-machine-learning)
 ### [Week 3: Deep learning essentials](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Deep-learning-essentials)
+### [Week 4: Review, Showcase & Project ideas](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Week-4:-Review-of-concepts-&-project-ideas)
+
 
 ## Month 2: Diving deeper into Generative AI
 ### [Week 1: Introduction to Generative AI](https://github.com/schwab-lobo/ast-gen-ai-learning/wiki/Introduction-to-Generative-AI)
