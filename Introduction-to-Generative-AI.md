@@ -21,6 +21,7 @@
 ### Generative AI Models
 
 ### Resources  
+* https://roadmap.sh/prompt-engineering 
 * 🔒 Gen AI At Schwab(CTO Forum 7/18/23)
 * 🎥 https://schw.co/ctof-genai-at-schwab
 * More examples and walk throughs of prompt engineering: [Prompt Engineering Guide – DAIR.AI](https://dair.ai/projects/prompt-engineering/)
