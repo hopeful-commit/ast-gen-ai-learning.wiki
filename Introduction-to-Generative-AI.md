@@ -17,6 +17,7 @@
 🎯 _Try out the examples as you watch the video_
 
 * [DLAI - ChatGPT Prompt Engineering for Developers (deeplearning.ai)](https://learn.deeplearning.ai/courses/chatgpt-prompt-eng/lesson/1/introduction)
+* [Say what you see - Learn the art of image prompting with the help of Google AI] (https://artsandculture.google.com/experiment/say-what-you-see/jwG3m7wQShZngw?hl=en)
 
 ### Generative AI Models
 
