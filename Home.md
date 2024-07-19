@@ -18,6 +18,8 @@ This 3 month learning path on Generative AI will provide a gentle introduction o
 * How to safely use AI assistants for coding and research
 * Prompt engineering for more optimal results
 
+### Interactive Roadmap
+https://roadmap.sh/r/embed?id=668ca9498896c6f50bfde711
 
 ## How to use this learning guide
 Please note the following icons in use throughout this guide.  
