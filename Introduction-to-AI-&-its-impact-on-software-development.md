@@ -9,6 +9,7 @@
 * 🎥 Watch 1hr of the video. Main presentation starts at 3:50. You can skip Q&A. This is a summary of the book on this topic by the author.
 
   * [https://www.youtube.com/watch?v=NMUqvhuDZtQ](https://urldefense.com/v3/__https:/www.youtube.com/watch?v=NMUqvhuDZtQ__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIWQROnv2$)
+  * Updated newer video that covers ChatGPT - https://www.youtube.com/watch?v=V95W9g-SsBU
   * The book is a very balanced introduction to all the concepts that is ideal for both technical and non-technical audience new to AI.
 
 #### 5 diagrams
