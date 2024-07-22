@@ -36,7 +36,7 @@
 🎯 _Apply your understanding in practice, refer back to above notes for help. You can also use ChatGPT to get answers, but ask it more questions about implementation details, academic papers, ..._  
 
 * Identify the types of AI you use on a regular basis
-* Predict which of the Software 2.0 or 3.0 will become a reality for yourself in 3-5 years
+* Predict which part of the Software 2.0 or 3.0 stack will become a reality for yourself in 3-5 years
 * Predict which branch of the AI (besides Gen AI) will be the next one to see major breakthrough and exponential growth 
 
 ##### Further reading/learning
