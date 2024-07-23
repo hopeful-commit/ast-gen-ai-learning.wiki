@@ -23,6 +23,12 @@ or
   * Create free Wolfram cloud account https://www.wolfram.com/cloud/, Watch short 5 min video about how to use the IDE.
   * Follow exercises here https://writings.stephenwolfram.com/2017/05/machine-learning-for-middle-schoolers/  
 
+or
+
+3. No code option
+
+  * https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/
+
 ### Other exercises 🛠️ 
 * Classification: https://www.wolfram.com/language/introduction-machine-learning/classification/
   * Try out a few examples, at least till Titanic survival plot by Class, Age etc.
