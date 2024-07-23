@@ -12,11 +12,13 @@
    * 📖 http://neuralnetworksanddeeplearning.com/chap1.html
    * 🎯 _Just get through the chapter, don't worry about the parts that don't make sense in first go, its not important for this exercise_
    * 🎥 Intro for the book by the author - https://www.youtube.com/watch?v=EoSKayBzi70 
-
+  
 ### Key frameworks: Tensorflow, PyTorch
 * 🛠️ Follow this interactive exercise:
   * https://course.fast.ai/#why-deep-learning - Lesson 1
     * Link to notebook : https://www.kaggle.com/code/jhoward/is-it-a-bird-creating-a-model-from-your-own-data
+* Alternate no-code option: https://jalammar.github.io/feedforward-neural-networks-visual-interactive/
+
 
 ### Additional resources
 * 🎥 https://www.youtube.com/playlist?list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0 - Playlist of short intros to concepts
