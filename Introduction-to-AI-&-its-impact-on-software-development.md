@@ -41,6 +41,3 @@
 
 ##### Further reading/learning
 📖 Artificial Intelligence (audiobook): https://libbyapp.com/library/schwabinfocenter/generated-245944/page-1/4733286 
-
-#### 🔒 Artificial Intelligence at Schwab(CTO Forum 6/22/23)
-* 🎥 [https://www.schw.co/ctof-ai-at-schwab](https://www.schw.co/ctof-ai-at-schwab)
