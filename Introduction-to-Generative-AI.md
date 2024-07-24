@@ -7,7 +7,9 @@
    * 🎥 LLM: What is it? - https://www.youtube.com/watch?v=5sLYAQS9sWQ&list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0&index=2
    * 🎥 Transformers : https://www.youtube.com/watch?v=ZXiruGOCn9s&list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0&index=7
    * 🎥 Prompt tuning: https://www.youtube.com/watch?v=TpMIssRdhco
-* Detailed intro - Also part of next NLP section
+* Detailed intro 
+   * 🎥 Intro to Large Language Models - https://youtu.be/zjkBMFhNj_g
+        * A detailed introduction, with simple analogies to understand LLMs.
    * 🎥 Generative AI in a Nutshell - how to survive and thrive in the age of AI https://www.youtube.com/watch?v=2IK3DFHRFfw
 
 * 📖 Read as much of the post as you can. Its also available in book form. https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/ 
