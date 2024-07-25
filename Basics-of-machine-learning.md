@@ -21,7 +21,13 @@ or
 
 2. use low-code option below with Wolfram cloud
   * Create free Wolfram cloud account https://www.wolfram.com/cloud/, Watch short 5 min video about how to use the IDE.
-  * Follow exercises here https://writings.stephenwolfram.com/2017/05/machine-learning-for-middle-schoolers/  
+  * Follow exercises here:
+     * https://www.wolfram.com/language/elementary-introduction/3rd-ed/22-machine-learning.html  
+     * [Classify-Wolfram Language Documentation](https://reference.wolfram.com/language/ref/Classify.html)
+     * [ClassifierInformation-Wolfram Language Documentation](https://reference.wolfram.com/language/ref/ClassifierInformation.html)
+     * [ClassifierFunction-Wolfram Language Documentation](https://reference.wolfram.com/language/ref/ClassifierFunction.html)
+     * [FindClusters-Wolfram Language Documentation](https://reference.wolfram.com/language/ref/FindClusters.html)
+     * [Predict-Wolfram Language Documentation](https://reference.wolfram.com/language/ref/Predict.html)
 
 or
 
