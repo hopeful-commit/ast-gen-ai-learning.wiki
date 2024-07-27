@@ -34,24 +34,7 @@ For some of the material you can choose to either watch the video or read the ma
 >🛠️ Exercise
 >
 >🔀 Choose video OR article (you are welcome to do both)
->
->🔒 Requires Schwab network access to view
 
-<!--
-Also we will use these 
-> [!NOTE]  
-> Highlights information that users should take into account, even when skimming.
-> [!TIP]
-> Optional information to help a user be more successful.
 
-> [!IMPORTANT]  
-> Crucial information necessary for users to succeed.
-
-> [!WARNING]  
-> Critical content demanding immediate user attention due to potential risks.
-
-> [!CAUTION]
-> Negative potential consequences of an action.
--->
 
 
