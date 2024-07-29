@@ -43,3 +43,5 @@ or
   * As time permits
 
 * Ranking (optional)
+
+* Austin House Price analysis - https://www.kaggle.com/code/nathanfstern/austin-house-price-prediction
