@@ -17,7 +17,7 @@
 ### Key frameworks: Tensorflow, PyTorch
 * 🛠️ Follow this interactive exercise:
   * https://course.fast.ai/#why-deep-learning - Lesson 1
-    * Link to notebook : https://www.kaggle.com/code/jhoward/is-it-a-bird-creating-a-model-from-your-own-data
+    * Link to notebook : https://www.kaggle.com/code/jhoward/practical-deep-learning-for-coders-chapter-1
 * Alternate no-code option: https://jalammar.github.io/feedforward-neural-networks-visual-interactive/
 
 
