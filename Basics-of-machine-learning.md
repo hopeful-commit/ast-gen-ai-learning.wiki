@@ -48,3 +48,4 @@ or
 * Ranking (optional)
 
 * Austin House Price analysis - https://www.kaggle.com/code/nathanfstern/austin-house-price-prediction
+* Another excellent crash course: https://developers.google.com/machine-learning/crash-course
