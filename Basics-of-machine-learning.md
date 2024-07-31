@@ -17,6 +17,9 @@
 
 1. Use source code from book above (https://www.manning.com/downloads/2099). For using Jupyter, use this guide:  https://www.kaggle.com/code/jhoward/jupyter-notebook-101
 
+   * You can also use https://www.kaggle.com/learn/intro-to-machine-learning
+
+
 or
 
 2. use low-code option below with Wolfram cloud
