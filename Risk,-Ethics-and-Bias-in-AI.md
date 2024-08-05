@@ -23,6 +23,7 @@
 
 * [A Right to Warn about Advanced Artificial Intelligence](https://righttowarn.ai/)
 * [AI For Good Lab - Microsoft Research: Ai-for-good-book](https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/ai-for-good-book/) (Chapter 2)
+* [Federal Mortage Data - Bias in Lending](https://ffiec.cfpb.gov/data-browser/graphs/quarterly/denials-cc-re-loan-purpose-home?periodLow=2018-Q1&periodHigh=2024-Q1&visibleSeries=Asian,Black,Hispanic,White)
 
 ### Exercise
 
