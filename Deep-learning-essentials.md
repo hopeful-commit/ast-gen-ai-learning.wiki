@@ -5,6 +5,7 @@
 ### Understanding deep learning & neural networks
 * 🎥 Machine learning vs deep learning - Watch introduction video 
   * https://www.youtube.com/watch?v=q6kJ71tEYqM - Machine learning vs deep learning 
+  * (Optional) https://www.youtube.com/watch?v=BR9h47Jtqyw - A friendly introduction to Deep Learning (you may have already grasped these, but repeat learning is helpful. 
   * https://www.youtube.com/watch?v=UNmqTiOnRfg - 2 layer network step-by-step
 * More detailed introduction 
   * 📖 https://www.3blue1brown.com/topics/neural-networks
