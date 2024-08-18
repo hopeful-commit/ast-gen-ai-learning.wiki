@@ -1,6 +1,8 @@
 ## Week 1 Introduction to Generative AI
 🎯 _Understand the foundational concepts behind how ChatGPT responds to questions_
 
+NOTE: We are just going to focus on language models and not images.
+
 ###  Foundational concepts
 
 * Simple, short videos
