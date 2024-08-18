@@ -6,7 +6,7 @@
 * Simple, short videos
    * 🎥 LLM: What is it? - https://www.youtube.com/watch?v=5sLYAQS9sWQ&list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0&index=2
    * 🎥 Transformers : https://www.youtube.com/watch?v=ZXiruGOCn9s&list=PLOspHqNVtKAC-FUNMq8qjYVw6_semZHw0&index=7
-   * 🎥 Prompt tuning: https://www.youtube.com/watch?v=TpMIssRdhco
+   * 🎥 GAN: https://www.youtube.com/watch?v=TpMIssRdhco
 * Detailed intro 
    * 🎥 Intro to Large Language Models - https://youtu.be/zjkBMFhNj_g
         * A detailed introduction, with simple analogies to understand LLMs.
