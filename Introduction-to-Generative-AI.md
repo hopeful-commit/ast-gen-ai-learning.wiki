@@ -26,7 +26,8 @@ NOTE: We are just going to focus on language models and not images.
 
 * Follow this roadmap - https://roadmap.sh/prompt-engineering 
   * You can use ChatGPT or Gemini from personal device (or)
-  * Use Lab instance in Cloud Skills Boost : https://www.cloudskillsboost.google/focuses/86503?catalog_rank=%7B%22rank%22%3A6%2C%22num_filters%22%3A1%2C%22has_search%22%3Atrue%7D&parent=catalog&search_id=35416445
+  * Use Lab instance in Cloud Skills Boost (search for GSP1209) [link](https://www.cloudskillsboost.google/focuses/86503?catalog_rank=%7B%22rank%22%3A6%2C%22num_filters%22%3A1%2C%22has_search%22%3Atrue%7D&parent=catalog&search_id=35416445)
+  * Once you are in Cloud Skills Boost, you can use the 'Prompt Gallery'
 
 * [DLAI - ChatGPT Prompt Engineering for Developers (deeplearning.ai)](https://learn.deeplearning.ai/courses/chatgpt-prompt-eng/lesson/1/introduction)
 * [Say what you see - Learn the art of image prompting with the help of Google AI] (https://artsandculture.google.com/experiment/say-what-you-see/jwG3m7wQShZngw?hl=en)
