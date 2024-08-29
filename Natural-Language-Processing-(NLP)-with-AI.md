@@ -13,6 +13,6 @@
 
 ## No-Code option
 
-Follow this course as much as you can in Hugging Face, try out the examples using Python.
+Complete this course in Cloud Skills Boost
 
 https://www.cloudskillsboost.google/paths/17/course_templates/40
