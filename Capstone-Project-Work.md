@@ -4,7 +4,7 @@
 
 https://data.nasdaq.com/tools/python
 
-## Capstone Project Repos
+### Capstone Project Repos
 Tribendu: https://github.com/tribendu/LLM-fine-tunig/tree/main
 
 Sougata: https://github.com/sougatasen/insightfi
