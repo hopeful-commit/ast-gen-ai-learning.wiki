@@ -4,8 +4,7 @@
 
 ### Understanding deep learning & neural networks
 * 🎥 Machine learning vs deep learning - Watch introduction video 
-  * https://www.youtube.com/watch?v=q6kJ71tEYqM - Machine learning vs deep learning 
-  * (Optional) https://www.youtube.com/watch?v=BR9h47Jtqyw - A friendly introduction to Deep Learning (you may have already grasped these, but repeat learning is helpful. 
+  * https://www.youtube.com/watch?v=BR9h47Jtqyw - A friendly introduction to Deep Learning
   * https://www.youtube.com/watch?v=UNmqTiOnRfg - 2 layer network step-by-step
 * More detailed introduction 
   * 📖 https://www.3blue1brown.com/topics/neural-networks
@@ -16,6 +15,7 @@
    * 🎥 Intro for the book by the author - https://www.youtube.com/watch?v=EoSKayBzi70 
   
 ### Key frameworks: Tensorflow, PyTorch
+* Setup Google Cloud Skills Boost and complete this course : https://www.cloudskillsboost.google/catalog_lab/2057
 * 🛠️ Follow this interactive exercise:
   * https://course.fast.ai/#why-deep-learning - Lesson 1
     * Link to notebook : https://www.kaggle.com/code/jhoward/practical-deep-learning-for-coders-chapter-1
