@@ -14,8 +14,9 @@
 #### 5 diagrams
 * 📖 Review these 5 diagrams on illustrations of the broader AI field of study.
   * [https://www.gptechblog.com/5-diagrams-to-help-you-understand-generative-ai/](https://urldefense.com/v3/__https:/www.gptechblog.com/5-diagrams-to-help-you-understand-generative-ai/__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIZB10gUU$)
-🎯 _Review just the few diagrams, you can optionally explore where the links take you_  
+🎯 _Review just the few diagrams, you can optionally explore where the links take you_ 
 
+  * This like is a good one to book mark and come back to next month: https://jalammar.github.io/illustrated-transformer/?ref=gptechblog.com
 
 #### Impacts on SW development
 * 📖 Some hypothesis focusing more narrowly in impact to our line of work:
@@ -24,8 +25,7 @@
   * Software 2.0 - This was written in 2017 [https://karpathy.medium.com/software-2-0-a64152b37c35](https://urldefense.com/v3/__https:/karpathy.medium.com/software-2-0-a64152b37c35__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIXACkZko$) - As written in 2017
   * Software 3.0 - Extendeds the above thinking further based on recent advances: https://medium.com/@itamar_f/software-3-0-the-era-of-intelligent-software-development-acd3cafe6cd7 
 
-## Review summarized deck putting most of the above together
-* TODO: Upload Ana's deck and include link
+
  
 #### How should we talk with AIs (Optional)
 * This was written in 2015, well before much of the advances in NLP and introduction of GPT. However, thinking about 'how to talk to AI' is still fundamental, especially as we get to Prompt engineering later on. 
