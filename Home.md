@@ -19,7 +19,9 @@ This 3 month learning path on Generative AI will provide a gentle introduction o
 * Prompt engineering for more optimal results
 
 ### Interactive Roadmap
-https://roadmap.sh/r/gen-ai-5izcv
+
+https://roadmap.sh/ai-engineer - This Roadmap is new, but it closely alings with what we have. 
+https://roadmap.sh/r/gen-ai-5izcv - This is our own roadmap we built in 2024, not updated to reflect new changes yet.
 
 ## How to use this learning guide
 Please note the following icons in use throughout this guide.  
