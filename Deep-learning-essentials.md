@@ -6,6 +6,7 @@
 * 🎥 Machine learning vs deep learning - Watch introduction video 
   * https://www.youtube.com/watch?v=BR9h47Jtqyw - A friendly introduction to Deep Learning
   * https://www.youtube.com/watch?v=UNmqTiOnRfg - 2 layer network step-by-step
+
 * More detailed introduction 
   * 📖 https://www.3blue1brown.com/topics/neural-networks
   * 🎥 https://www.youtube.com/watch?v=aircAruvnKk
@@ -13,7 +14,12 @@
    * 📖 http://neuralnetworksanddeeplearning.com/chap1.html
    * 🎯 _Just get through the chapter, don't worry about the parts that don't make sense in first go, its not important for this exercise_
    * 🎥 Intro for the book by the author - https://www.youtube.com/watch?v=EoSKayBzi70 
+
+### Tutorial with interaction
+
+* https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/
   
+
 ### Key frameworks: Tensorflow, PyTorch
 * Setup Google Cloud Skills Boost and complete this course : https://www.cloudskillsboost.google/catalog_lab/2057
 * 🛠️ Follow this interactive exercise:
