@@ -7,12 +7,11 @@
 * 🔀 Read introduction to ML, rest of this section is interactive trials
   * 📖  https://livebook.manning.com/book/machine-learning-bookcamp/chapter-1/ - read Free 1st chapter
   * 🎥 Watch video https://www.youtube.com/watch?v=h0e2HAPTGF4 - MIT open course ware offers fantastic introduction
+* Beginners tutorial / refresher on statistics for ML: https://www.jmp.com/en_us/statistics-knowledge-portal.html
 
 ### Interactive exercise 🛠️
 🎯 _Go beyond theory, try changing data and see how it changes results_   
 🎯 _Get familiar with Python (preferred) or Wolfram IDE to try out other techniques and go beyond the basics_   
-
-* 🔀 Choose python or Wolfram cloud to try out some exercises
 
 1. Use source code from book above (https://www.manning.com/downloads/2099). For using Jupyter, use this guide:  https://www.kaggle.com/code/jhoward/jupyter-notebook-101
 
