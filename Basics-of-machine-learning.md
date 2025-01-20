@@ -17,12 +17,7 @@
 
    * or  use https://www.kaggle.com/learn/intro-to-machine-learning
 
-or
-
-2. No code option
-
-  * https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/
-
+### Additional exercises / examples
 
 * Austin House Price analysis - https://www.kaggle.com/code/nathanfstern/austin-house-price-prediction
 * Another excellent crash course: https://developers.google.com/machine-learning/crash-course
